@@ -1,0 +1,44 @@
+# Unison default configuration for lazy co-movement trajectory joins
+
+# Three-stage arrival-gap-guided lazy pushdown parameters
+pushdown:
+  bucket_width_sec: 10.0
+  gamma_transit: 4.0
+  gamma_diff: 1.50
+  max_co_gap_sec: 10.0
+  max_companions: 16
+  min_tailgate_gap_sec: 0.8
+  max_tailgate_gap_sec: 10.0
+  min_loc_std_sec: 0.75
+  min_transit_floor_sec: 1.5
+  partition_sec: 1500.0
+  overlap_sec: 240.0
+  enable_stage1: true
+  enable_stage2_diff: true
+  enable_stage3_hop: true
+  allow_signal_split: false
+  red_phase_sec: 28.0
+
+# Risk-adaptive pool sizing and non-reverse ladder cavity BP parameters
+adaptive_cbo:
+  k_min: 1
+  k_max: 8
+  fixed_k: null
+  lambda_cost: 0.025
+  inference_mode: "coupled_ladder_bp"
+  num_bp_iters: 3
+  bp_damping: 0.48
+  enable_coupling_potential: true
+  enable_hub_defense: true
+  tau_vis: 12.0
+  alpha_kin: 0.35
+  min_vis_sim: null
+  lambda_hub: 1.65
+  hub_z_threshold: 2.18
+  beta_quad: 0.55
+  beta_cons: 1.40
+  beta_cons_out: -0.22
+  posterior_threshold: 0.52
+  allow_signal_split: false
+  red_phase_sec: 28.0
+  reid_gpu_ms_per_crop: null
