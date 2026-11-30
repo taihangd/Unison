@@ -1,4 +1,4 @@
-# Unison default configuration for lazy co-movement trajectory joins
+# Unison default configuration for query-guided co-movement trajectory joins
 
 # Three-stage arrival-gap-guided lazy pushdown parameters
 pushdown:

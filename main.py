@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Main query compilation and execution pipeline for Unison."""
+"""Query-guided co-movement trajectory join compilation and execution pipeline for Unison."""
 
 from __future__ import annotations
 

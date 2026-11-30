@@ -1,6 +1,6 @@
-# Unison: Lazy Co-Movement Trajectory Joins over Unmaterialized Multi-Camera Video
+# Unison: Query-Guided Co-Movement Trajectory Joins over Unmaterialized Multi-Camera Video
 
-Reference implementation of **Unison** for lazy co-movement trajectory joins over unmaterialized multi-camera video. Extended proofs and evaluation details are provided in [Unison_Supplement.pdf](Unison_Supplement.pdf).
+Reference implementation of **Unison** for query-guided co-movement trajectory joins over unmaterialized multi-camera video. Extended proofs and evaluation details are provided in [Unison_Supplement.pdf](Unison_Supplement.pdf).
 
 ## Repository Structure
 
